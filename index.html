@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="pt-BR" data-tema="claro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#12372F">
+<title>30 Leis da Sabedoria</title>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&family=Archivo:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--papel:#fff;--tinta:#1b2b27;--titulo:#12372F;--apoio:#4c6760;--linha:#c5d0cb;--cobre:#a84a24;--caixa:#F1E6DC;--botao:#12372F;--botao-t:#fff;--fs:20px}
+[data-tema=sepia]{--papel:#f4e9d3;--tinta:#3a2e20;--titulo:#3b2f1c;--apoio:#6d5a40;--linha:#d2c09d;--cobre:#96411f;--caixa:#e9d8b8}
+[data-tema=escuro]{--papel:#111715;--tinta:#cfd8d4;--titulo:#e9efec;--apoio:#93a69f;--linha:#33423d;--cobre:#e9a37c;--caixa:#1d2a26;--botao:#e9a37c;--botao-t:#111715}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%;overflow:hidden;background:var(--papel);color:var(--tinta)}
+body{font-family:Newsreader,Georgia,serif;font-size:var(--fs);line-height:1.5;display:flex;flex-direction:column;height:100dvh;-webkit-text-size-adjust:100%}
+button,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0;touch-action:manipulation}
+:focus-visible{outline:3px solid var(--cobre);outline-offset:2px}
+.ui{font-family:Archivo,system-ui,sans-serif;font-weight:600}
+header,footer{flex:none;display:flex;align-items:center;justify-content:space-between;font:600 14px Archivo,system-ui,sans-serif;color:var(--apoio);width:100%;max-width:680px;margin:0 auto}
+header{padding:calc(env(safe-area-inset-top) + 4px) 10px 0}
+footer{padding:0 10px calc(env(safe-area-inset-bottom) + 4px)}
+header button,footer button{min-width:48px;min-height:48px;padding:0 12px}
+footer span{text-align:center;font-variant-numeric:tabular-nums}
+.barra{height:3px;background:var(--linha);flex:none}.barra i{display:block;height:100%;width:0;background:var(--cobre)}
+main{flex:1;min-height:0;position:relative;width:100%;max-width:680px;margin:0 auto}
+.pg{position:absolute;inset:0;padding:10px 26px 14px;overflow-y:auto;overflow-x:hidden;overflow-wrap:break-word}
+.pg.mede{visibility:hidden;pointer-events:none}
+.pg>*+*{margin-top:.85em}
+h1{font-weight:500;font-size:1.75em;line-height:1.1;color:var(--titulo);text-wrap:balance}
+h2{font:700 .8em/1.3 Archivo,system-ui,sans-serif;color:var(--titulo)}
+.sub{font:500 .8em/1.4 Archivo,system-ui,sans-serif;color:var(--apoio)}
+.et{font:600 .75em Archivo,system-ui,sans-serif;color:var(--cobre)}
+.v{border-left:4px solid var(--cobre);padding-left:16px;font-style:italic;font-size:1.06em;line-height:1.4;color:var(--titulo)}
+.v b{display:block;font:600 13px/1.4 Archivo,system-ui,sans-serif;color:var(--cobre);margin-top:6px}
+.ch{background:var(--caixa);color:var(--titulo);padding:20px;font-size:1.25em;line-height:1.3;text-wrap:balance}
+.ass{color:var(--cobre);font-style:italic;font-size:1.1em}
+.sit b{display:block;font:700 .78em/1.4 Archivo,system-ui,sans-serif;color:var(--titulo)}
+.perg{font-size:1.3em;line-height:1.25;color:var(--cobre);text-wrap:balance}
+.capa{position:absolute;inset:0;margin:0!important;background:#12372F;color:#fff;padding:34px 30px;display:flex;flex-direction:column}
+.capa .n{font-size:min(52vw,40vh,260px);line-height:.8;color:#E08A5B;letter-spacing:-.04em;margin-left:-.03em}
+.capa .t{font-size:clamp(38px,12vw,60px);line-height:1;margin-top:auto}
+.capa .s{font:500 16px/1.4 Archivo,system-ui,sans-serif;margin-top:16px;max-width:21em}
+.capa .a{color:#E9A37C;font-size:20px;margin-top:22px}
+textarea{width:100%;min-height:8em;background:transparent;border:1px solid var(--apoio);border-radius:4px;padding:12px;line-height:1.45;resize:vertical;display:block}
+textarea.b{min-height:4.6em}
+input[type=text],input[type=time]{width:100%;min-height:50px;background:transparent;border:1px solid var(--apoio);border-radius:4px;padding:8px 12px}
+[data-tema=escuro] input{color-scheme:dark}
+label.c{display:block}label.c span{display:block;font:600 .78em/1.4 Archivo,system-ui,sans-serif;margin-bottom:6px;color:var(--titulo)}
+::placeholder{color:var(--apoio);opacity:1}
+.op{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;padding:13px 14px;border:1px solid var(--apoio);border-radius:4px;line-height:1.35}
+.op+.op{margin-top:8px}
+.op::before{content:"";flex:none;width:22px;height:22px;border:2px solid var(--apoio);border-radius:3px;margin-top:.1em}
+.op[aria-checked=true]{background:var(--caixa);border-color:var(--cobre)}
+.op[aria-checked=true]::before{background:var(--cobre);border-color:var(--cobre);box-shadow:inset 0 0 0 4px var(--caixa)}
+.bt{display:block;width:100%;min-height:54px;padding:12px 18px;border-radius:4px;background:var(--botao);color:var(--botao-t);font:600 17px/1.25 Archivo,system-ui,sans-serif}
+.bt.x{background:transparent;color:var(--titulo);border:1px solid var(--apoio)}
+.bt+.bt{margin-top:10px}
+.nota{padding:10px 0;border-bottom:1px solid var(--linha);line-height:1.3}
+.nota div{display:flex;gap:14px;justify-content:space-between}.nota output{font:700 1em Archivo,system-ui,sans-serif;color:var(--cobre);min-width:1.6em;text-align:right}
+input[type=range]{width:100%;height:40px;accent-color:var(--cobre);display:block}
+.res{border-top:1px solid var(--linha)}
+.res div{padding:10px 0;border-bottom:1px solid var(--linha);white-space:pre-wrap;line-height:1.4}
+.res b{display:block;font:600 13px/1.4 Archivo,system-ui,sans-serif;color:var(--cobre)}
+.msg{font:500 15px/1.45 Archivo,system-ui,sans-serif;color:var(--apoio);min-height:1.45em}
+.resp{display:flex;flex-direction:column;align-items:center;text-align:center;gap:20px;min-height:88%;justify-content:center}
+.circ{width:min(56vw,30vh,240px);aspect-ratio:1;border-radius:50%;background:var(--caixa);border:2px solid var(--cobre);transform:scale(.55);transition:transform 1s ease-in-out}
+.resp .diz{font-size:1.5em;line-height:1.2;color:var(--titulo);min-height:2.4em;display:flex;align-items:center}
+dialog{border:0;padding:0;margin:0;width:100%;max-width:none;height:100%;max-height:none;background:var(--papel);color:var(--tinta)}
+dialog>div{max-width:680px;margin:0 auto;padding:18px 26px 40px}
+dialog .topo{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+dialog .topo button{min-height:48px;padding:0 4px;color:var(--cobre)}
+.ir{display:block;width:100%;text-align:left;min-height:50px;padding:12px 0;border-bottom:1px solid var(--linha);line-height:1.3}
+.ir[aria-current=true]{color:var(--cobre)}
+.seg{display:flex;gap:10px;margin:8px 0 24px}.seg button{flex:1;min-height:54px;border:1px solid var(--apoio);border-radius:4px;font:600 16px Archivo,system-ui,sans-serif}
+.seg button[aria-pressed=true]{border:3px solid var(--cobre)}
+@media (prefers-reduced-motion:reduce){.circ{transition:none!important;transform:scale(.8)!important}}
+</style>
+</head>
+<body>
+<header><button id="bi">Índice</button><span id="cap"></span><button id="ba" aria-label="Letra e cor da página">Aa</button></header>
+<main id="m"></main>
+<div class="barra" aria-hidden="true"><i id="pr"></i></div>
+<footer><button id="ant">Voltar</button><span id="num" aria-live="polite"></span><button id="seg">Avançar</button></footer>
+<dialog id="di" aria-label="Índice"><div><div class="topo"><h1>Índice</h1><button class="ui" data-f>Fechar</button></div><div id="lista"></div></div></dialog>
+<dialog id="da" aria-label="Letra e cor"><div><div class="topo"><h1>Leitura</h1><button class="ui" data-f>Fechar</button></div>
+<h2>Tamanho da letra</h2><div class="seg" id="tl"><button data-v="18" style="font-size:15px">Aa</button><button data-v="20" style="font-size:19px">Aa</button><button data-v="23" style="font-size:24px">Aa</button><button data-v="27" style="font-size:29px">Aa</button></div>
+<h2>Cor da página</h2><div class="seg" id="tc"><button data-v="claro" style="background:#fff;color:#1b2b27">Branca</button><button data-v="sepia" style="background:#f4e9d3;color:#3a2e20">Sépia</button><button data-v="escuro" style="background:#111715;color:#cfd8d4">Escura</button></div>
+<p>A sabedoria vem em primeiro lugar. Vá atrás dela.</p></div></dialog>
+<script>
+const L={"ab": {"AJUDA": "Se alguém machuca ou ameaça você, buscar ajuda também é ouvir a Deus.", "ANTES": "Você está lendo estas palavras. Talvez haja algum barulho por perto. Talvez o dia ainda esteja pesando nos ombros.|Deixe pesar. Por enquanto, só perceba.|Perceba o ar entrando. Ninguém precisou mandar. Você respirou a noite inteira sem decidir, e o seu coração bateu em cada hora que você esqueceu dele.|Há uma vida em você que trabalha em silêncio. Deus a colocou aí.", "BARCO": "Na tempestade, os discípulos se desesperavam, e Jesus dormia no barco. Ele acordou, falou com o vento, e tudo se acalmou.|Confiar é fazer a sua parte sem carregar o mundo inteiro. Você rema. Ele conhece o mar.", "BARCO_R": "Marcos 4:37-40", "CONTROLE": "Ele está no controle.", "DIA": [["Ao acordar", "A mão já procura o celular. Espere. Respire antes de o mundo entrar. O dia começou, e Ele já estava aqui."], ["No trânsito", "Alguém fecha você, e o corpo endurece. Solte os ombros, com os olhos na rua. Você não controla o outro carro. Pode cuidar da sua resposta."], ["Na mensagem que machuca", "O dedo já está escrevendo. Vire a tela para baixo. Respire. A resposta pode esperar a calma chegar."], ["Na discussão em casa", "As vozes sobem. Baixe a sua. Deixe um silêncio entre a frase do outro e a sua. Às vezes, é nele que a paz entra."], ["Com a conta na mão", "O peito aperta. Respire antes de somar. Ele está no controle, e você tem uma parte a fazer: olhe o número e escolha um passo."], ["Na sala de espera", "O relógio parece parado. Ponha a mão no peito e sinta a respiração. Até aqui, você foi sustentado."], ["Quando algo emociona você", "Um filme, uma música, uma conversa. Os olhos enchem, e você não sabe explicar. Não mude de assunto. Fique ali e pergunte: o que o Senhor está me mostrando?"], ["Antes de dormir", "A cabeça repassa tudo. Entregue uma coisa de cada vez, a cada respiração. Você pode descansar. Ele continua acordado."]], "FUNDO": "Na superfície, a água se agita: a pressa, a cobrança, a opinião dos outros. Mais fundo, ela é calma.|No fundo também moram coisas que você guardou sem perceber. Uma frase ouvida na infância. Um medo que já teve motivo. Um \"eu não consigo\" repetido tantas vezes que começou a parecer verdade.|Muitas das suas decisões nascem ali, antes das palavras. Você responde, e só depois entende por quê.|Então, com carinho, pergunte: quem está decidindo por mim? A minha fé ou o meu medo antigo?|Não force a resposta. Água mexida não mostra o fundo. Espere assentar.", "FUNDO_V": ["Os propósitos do coração são como águas profundas, e quem tem entendimento sabe buscá-los.", "Provérbios 20:5"], "LUGAR1": "Lembre-se de um momento em que você sentiu paz. Pode ter durado só um minuto.|Onde você estava? Que luz havia ali? Que som, ou que silêncio? Em que parte do corpo a paz ficou?|Ponha a mão no peito. Respire devagar, três vezes. Na última, diga baixinho:", "LUGAR2": "Se nenhuma lembrança vier, tudo bem. Este momento pode ser o primeiro.|Repita esse gesto a cada lei. Com o tempo, a mão no peito vai lembrar você do caminho. E, num dia difícil, você já saberá como voltar.", "MATUR": "A fé também amadurece, e essa idade não tem tempo certo. Você vai perceber aos poucos.|Talvez hoje você assista a um filme, veja uma situação na vida ou converse com alguém, e aquilo desperte algo em você. Às vezes você se emociona porque sente a presença. Sente que existe uma força maior, que está mostrando, que está conduzindo.|Quando isso acontecer, não tenha pressa. Pare. Respire. Escute.|É aí que este livro começa.", "PARE": "Deus fala com você também numa terça-feira comum. Muitas vezes, o barulho é que está alto demais.", "PARE2": "Depois, dê o próximo passo.", "PARE_V": ["Aquietem-se e saibam que eu sou Deus.", "Salmo 46:10"], "PASSOS": [["Pare.", "Solte o que está na mão."], ["Respire.", "Três vezes, devagar. Sinta o ar entrar e sair."], ["Escute.", "Fique um instante em silêncio e diga: Ele está no controle."]], "PESSOA1": "Agora imagine uma manhã, daqui a alguns meses. A mesma casa. Os mesmos problemas de gente comum.|Chega uma mensagem dura. Você lê. Sente o calor subir. E, entre o calor e a resposta, existe um espaço.|Nele, você respira. Escolhe. A sua voz sai mais baixa, e alguém em casa percebe a diferença.|O que essa pessoa já entendeu, que você está começando a entender agora?|Guarde a primeira coisa que vier. Depois, leve a Deus em oração, compare com a Palavra e converse com alguém sábio.", "PESSOA2": "A sabedoria estava chamando antes de você abrir este livro.|Respire.|Vire a página.", "PESSOA_CH": "O que vem do fundo merece ser ouvido, e também examinado.", "PORQUE": "Eu passei pelos piores momentos da minha vida. Em várias missões, estive entre a vida e a morte, e a indecisão estava ali comigo.|Houve um momento em que só no silêncio, na respiração, eu conseguia enxergar. Ali eu percebi a sabedoria, o poder de Deus e do Espírito Santo.|Ela sempre esteve conosco. Nós é que nunca acessamos.|Foi por isso que escrevi estas 30 leis. Para que você encontre esse silêncio antes de precisar dele."}, "aviso": ["Os versículos aparecem em palavras simples, escritos para facilitar a leitura. Eles resumem o sentido do texto e não substituem a tradução da sua Bíblia. Abra a sua e leia o trecho completo.", "Este livro serve a cristãos de diferentes igrejas. Ele não toma o lugar da sua comunidade, do seu padre ou do seu pastor.", "Se você vive violência, uma crise de saúde ou um sofrimento que não passa, procure ajuda agora. Fale com alguém de confiança e com um profissional. No Brasil, o CVV atende de graça pelo 188, a qualquer hora, e a Central de Atendimento à Mulher atende pelo 180. Em emergência, ligue 190 ou 192."], "areas": ["Eu paro antes de responder quando estou com raiva ou com medo", "Eu reconheço quando estou errado", "Eu ouço as pessoas até o fim", "Eu peço conselho a quem pode discordar de mim", "Eu digo não quando preciso", "Eu termino o que começo", "Minhas palavras fazem bem a quem mora comigo", "Meu tempo vai para o que eu digo que amo", "Eu separo um momento para Deus com calma", "Eu durmo em paz com as decisões que tomo"], "leis": [{"n": 1, "t": "A Prioridade Invisível", "sub": "Tudo muda quando você escolhe o que realmente importa", "ref": "Provérbios 4:7", "v": "A sabedoria vem em primeiro lugar. Vá atrás dela, e use tudo o que você tem para ganhar entendimento.", "cena": "Pense na sua última semana. Você cuidou do celular, das contas, do trabalho, da casa. Respondeu quem chamou mais alto.|Agora procure o momento em que você parou para pensar em como está vivendo. Para muita gente, esse momento não existiu. Ninguém decidiu deixar isso de fora. Só não coube.", "fundo": "O que é urgente faz barulho. O que é importante espera calado. Por isso a sabedoria quase sempre perde a vez: ela não manda mensagem nem cobra multa.|Provérbios fala dela como quem fala de uma compra. Custa alguma coisa. Custa tempo, custa silêncio, custa admitir que você ainda não sabe.|E há um preço em não buscar. Ele aparece mais tarde, na conversa que ninguém teve, na dívida feita por impulso, no filho que cresceu enquanto você resolvia o resto.|Colocar a sabedoria em primeiro lugar é decidir como você quer viver antes que a pressa decida por você.", "lei": "O que você não coloca em primeiro lugar acaba ficando com as sobras.", "perg": "O que eu digo que é importante, mas que só recebe o que sobra de mim?", "ora": "Senhor, me ajuda a dar o primeiro lugar ao que merece o primeiro lugar. Quero viver com entendimento, e começar por hoje.", "resp": "Antes de abrir o celular, três respirações. Pergunte: o que vem primeiro hoje?", "comp": ["Separar dez minutos por dia para este livro e para pensar na minha vida.", "Respirar três vezes antes de abrir o celular de manhã.", "Dar tempo de verdade a alguém que só recebe as minhas sobras."]}], "amostra": true};
+const $=s=>document.querySelector(s),esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const CH="leis-sabedoria-v1";let guarda=true,E={};
+try{E=JSON.parse(localStorage.getItem(CH)||"{}")||{};localStorage.setItem(CH+"t","1");localStorage.removeItem(CH+"t")}catch(e){guarda=false}
+const salva=()=>{try{localStorage.setItem(CH,JSON.stringify(E))}catch(e){guarda=false}};
+const aspas=s=>s.replace(/"([^"]*)"/g,"\u201c$1\u201d"),p=t=>t.split("|").map(x=>`<p>${esc(aspas(x))}</p>`);
+/* ---------- blocos: h = html, novo = começa página, so = página inteira, cap = capítulo ---------- */
+const B=[];const add=(h,o={})=>B.push({h,...o});const pars=t=>p(t).forEach(h=>add(h));
+const tit=(t,cap,ex="")=>add(`${ex}<h1>${esc(t)}</h1>`,{novo:1,cap:cap??t});
+const vers=(t,r)=>add(`<div class="v">${esc(t)}<b>${esc(r)}, em palavras simples</b></div>`);
+const A=L.ab;
+add(`<div class="capa"><div class="n">30</div><div class="t">Leis da<br>Sabedoria</div><div class="s">Um caminho de 30 semanas pela Bíblia, para decidir com mais clareza</div><div class="a">Thiago Bittencourt</div></div>`,{novo:1,so:1,cap:"Capa"});
+tit("Por que escrevi este livro");pars(A.PORQUE);add('<p class="ass">Thiago Bittencourt</p>');
+tit("Antes da primeira lei");pars(A.ANTES);
+tit("O que mora no fundo");vers(...A.FUNDO_V);pars(A.FUNDO);
+tit("Um lugar para voltar");pars(A.LUGAR1);add(`<div class="ch">${A.CONTROLE}</div>`);
+respira("Ponha a mão no peito e respire comigo.");
+pars(A.LUGAR2);
+tit("A pessoa que já está chegando");pars(A.PESSOA1);add(`<div class="ch">${A.PESSOA_CH}</div>`);pars(A.PESSOA2);
+tit("A maturidade da fé");pars(A.MATUR);
+tit("Pare. Respire. Escute.");vers(...A.PARE_V);pars(A.PARE);A.PASSOS.forEach(x=>add(`<p><b>${x[0]}</b> ${x[1]}</p>`));pars(A.PARE2);
+tit("Observe no seu dia");A.DIA.forEach(x=>add(`<div class="sit"><b>${x[0]}</b>${x[1]}</div>`));
+tit("Ele está no controle");pars(A.BARCO);add(`<p class="sub">${A.BARCO_R}</p>`);add(`<p><i>${A.AJUDA}</i></p>`);
+tit("Antes de começar");L.aviso.forEach(x=>add(`<p>${esc(x)}</p>`));add(`<p>O que você escreve aqui fica guardado só neste aparelho. Ninguém mais recebe. No fim de cada lei, você pode levar a sua folha em PDF.</p>`);
+add(`<h1>Onde estou hoje</h1><p>Dê uma nota de 0 a 10. Seja sincero: esta página é só sua.</p>${L.areas.map((a,i)=>`<div class="nota"><div><span id="a${i}">${esc(a)}</span><output id="o${i}"></output></div><input type="range" min="0" max="10" step="1" data-k="nota${i}" data-o="o${i}" aria-labelledby="a${i}"></div>`).join("")}`,{novo:1,so:1,cap:"Onde estou hoje"});
+L.leis.forEach(l=>{const n=l.n,k="l"+n+"_";
+ tit(l.t,`Lei ${n}. ${l.t}`,`<p class="et">Lei ${n} de 30</p>`);add(`<p class="sub">${esc(l.sub)}</p>`);vers(l.v,l.ref);pars(l.cena);pars(l.fundo);add(`<div class="ch">${esc(l.lei)}</div>`);
+ respira(l.resp);
+ add(`<p class="et">Lei ${n} · Olhe para dentro</p><label class="c" for="${k}r"><p class="perg">${esc(l.perg)}</p></label><textarea id="${k}r" data-k="${k}r" placeholder="Escreva com sinceridade"></textarea><p class="msg">Fica guardado só neste aparelho.</p>`,{novo:1,so:1,cap:`Lei ${n}. Minha resposta`});
+ add(`<p class="et">Lei ${n} · Meu compromisso</p><h1>O que eu prometo nesta semana</h1><p>Escolha um ou mais. Promessa pequena é a que se cumpre.</p><div role="group" aria-label="Compromissos">${l.comp.map((c,i)=>`<button class="op" role="checkbox" data-op="${k}c" data-i="${i}">${esc(c)}</button>`).join("")}</div><label class="c"><span>Ou escreva o seu</span><textarea class="b" data-k="${k}p"></textarea></label><label class="c"><span>Meu horário de todo dia</span><input type="time" data-k="${k}h"></label>`,{novo:1,so:1,cap:`Lei ${n}. Meu compromisso`});
+ add(`<p class="et">Lei ${n} · Minha folha</p><h1>Leve com você o que prometeu</h1><label class="c"><span>Seu nome (se quiser)</span><input type="text" data-k="nome" autocomplete="off" maxlength="60"></label><div class="res" data-res="${n}"></div><button class="bt" data-pdf="${n}">Mandar a folha para mim</button><button class="bt x" data-baixa="${n}">Baixar o PDF</button><p class="msg" role="status" data-msg></p>`,{novo:1,so:1,cap:`Lei ${n}. Minha folha em PDF`});
+ add(`<p class="et">Lei ${n} · No domingo</p><h1>O que mudou em mim?</h1><p>Volte aqui no domingo. Sobre o que você prometeu:</p><div role="radiogroup" aria-label="Cumpri o que prometi">${["Cumpri","Cumpri em parte","Ainda não cumpri"].map((c,i)=>`<button class="op" role="radio" data-um="${k}d" data-i="${i}">${c}</button>`).join("")}</div><label class="c"><span>O que eu percebi</span><textarea class="b" data-k="${k}m"></textarea></label><button class="bt" data-pdf="${n}">Mandar a folha completa</button><p class="msg" role="status" data-msg></p><p><b>Oração.</b> <i>${esc(l.ora)}</i></p>`,{novo:1,so:1,cap:`Lei ${n}. No domingo`});
+});
+if(L.amostra){tit("Fim da amostra");pars("Você leu a abertura e a primeira lei. O livro completo traz as 30.|Antes de fechar, respire mais uma vez.");add(`<div class="ch">${A.CONTROLE}</div>`)}
+function respira(t){add(`<div class="resp"><p>${esc(t)}</p><div class="circ"></div><p class="diz" aria-live="polite"></p><button class="bt" data-resp>Respirar três vezes</button></div>`,{novo:1,so:1});B.depois=1}
+/* ---------- paginação ---------- */
+let P=[],at=0,timers=[];const m=$("#m");
+function pagina(){
+ const d=document.createElement("div");d.className="pg mede";m.append(d);P=[];let cur=null,cap="",forca=false;
+ B.forEach((b,i)=>{if(b.cap)cap=b.cap;
+  const t=document.createElement("template");t.innerHTML=b.h;const els=[...t.content.children];
+  if(b.so){P.push({i,ids:[i],cap});cur=null;d.innerHTML="";return}
+  if(!cur||b.novo){cur={i,ids:[],cap};P.push(cur);d.innerHTML=""}
+  d.append(...els);
+  if(cur.ids.length&&d.scrollHeight>d.clientHeight+1){els.forEach(e=>e.remove());
+   /* não deixa título sozinho no pé da página */
+   cur={i,ids:[],cap};P.push(cur);d.innerHTML="";d.append(...els)}
+  cur.ids.push(i)});
+ d.remove()}
+function mostra(n,dir){timers.forEach(clearTimeout);timers=[];at=Math.max(0,Math.min(P.length-1,n));const g=P[at];
+ m.innerHTML=`<section class="pg" tabindex="-1">${g.ids.map(i=>B[i].h).join("")}</section>`;
+ const s=m.firstChild;liga(s);
+ if(dir&&!matchMedia("(prefers-reduced-motion:reduce)").matches)s.animate([{opacity:0,transform:`translateX(${dir*24}px)`},{opacity:1,transform:"none"}],{duration:180,easing:"ease-out"});
+ $("#cap").textContent=at?(g.cap.match(/^Lei \d+/)||["30 Leis da Sabedoria"])[0]:"";$("#num").textContent=`${at+1} de ${P.length}`;$("#pr").style.width=(P.length>1?at/(P.length-1)*100:100)+"%";
+ $("#ant").style.visibility=at?"":"hidden";$("#seg").style.visibility=at<P.length-1?"":"hidden";
+ E.pos=g.i;salva()}
+const acha=i=>{let r=0;P.forEach((g,n)=>{if(g.i<=i)r=n});return r};
+const vai=d=>{const n=at+d;if(n>=0&&n<P.length)mostra(n,d)};
+function refaz(){const i=E.pos||0;pagina();mostra(acha(i))}
+function liga(s){
+ s.querySelectorAll("[data-k]").forEach(x=>{const k=x.dataset.k,o=x.dataset.o&&s.querySelector("#"+x.dataset.o);
+  if(E[k]!=null)x.value=E[k];if(o)o.textContent=E[k]??"?";
+  x.addEventListener("input",()=>{E[k]=x.value;if(o)o.textContent=x.value;salva();resumo(s)});
+  if(o)x.addEventListener("click",()=>{E[k]=x.value;o.textContent=x.value;salva()})});
+ const mk=()=>{s.querySelectorAll("[data-op]").forEach(b=>b.setAttribute("aria-checked",(E[b.dataset.op]||[]).includes(+b.dataset.i)));s.querySelectorAll("[data-um]").forEach(b=>b.setAttribute("aria-checked",E[b.dataset.um]===+b.dataset.i))};mk();
+ s.querySelectorAll("[data-op]").forEach(b=>b.onclick=()=>{const k=b.dataset.op,i=+b.dataset.i,a=E[k]||[];E[k]=a.includes(i)?a.filter(x=>x!==i):[...a,i].sort((x,y)=>x-y);salva();mk()});
+ s.querySelectorAll("[data-um]").forEach(b=>b.onclick=()=>{E[b.dataset.um]=+b.dataset.i;salva();mk()});
+ resumo(s);
+ const msg=s.querySelector("[data-msg]");if(msg&&!guarda)msg.textContent="Este navegador não está guardando as respostas. Baixe a folha antes de fechar.";
+ s.querySelectorAll("[data-pdf],[data-baixa]").forEach(b=>b.onclick=()=>manda(+(b.dataset.pdf||b.dataset.baixa),!!b.dataset.baixa,msg));
+ const r=s.querySelector("[data-resp]");if(r)r.onclick=()=>respirar(s,r)}
+function respirar(s,b){const c=s.querySelector(".circ"),d=s.querySelector(".diz");b.style.visibility="hidden";let t=0;const em=(ms,f)=>timers.push(setTimeout(f,ms));
+ for(let i=0;i<3;i++){em(t,()=>{d.textContent="Inspire";c.style.transition="transform 4s ease-in-out";c.style.transform="scale(1)"});t+=4000;em(t,()=>{d.textContent="Solte devagar";c.style.transition="transform 6s ease-in-out";c.style.transform="scale(.55)"});t+=6000}
+ em(t,()=>{d.textContent=A.CONTROLE;b.textContent="Respirar de novo";b.style.visibility=""})}
+/* ---------- a folha ---------- */
+function dados(n){const l=L.leis.find(x=>x.n===n),k="l"+n+"_",h=E[k+"h"],pr=(E[k+"c"]||[]).map(i=>l.comp[i]);if((E[k+"p"]||"").trim())pr.push(E[k+"p"].trim());
+ const r=[[l.perg,(E[k+"r"]||"").trim()],["O que eu prometi",pr.map(q=>pr.length>1?"• "+q:q).join("\n")],["Meu horário de todo dia",h||""]];
+ if(E[k+"d"]!=null)r.push(["No domingo",["Cumpri","Cumpri em parte","Ainda não cumpri"][E[k+"d"]]]);if((E[k+"m"]||"").trim())r.push(["O que eu percebi",E[k+"m"].trim()]);
+ return{l,r:r.filter(x=>x[1])}}
+function resumo(s){const x=s.querySelector("[data-res]");if(!x)return;const{r}=dados(+x.dataset.res);x.innerHTML=r.length?r.map(a=>`<div><b>${esc(a[0])}</b>${esc(a[1])}</div>`).join(""):"<div>Você ainda não escreveu nem escolheu nada. Volte duas páginas, se quiser preencher.</div>"}
+function folha(n){const{l,r}=dados(n),W=1240,H=1754,M=120,T=W-2*M,out=[];let c,x,y;
+ const pag=()=>{c=document.createElement("canvas");c.width=W;c.height=H;x=c.getContext("2d");x.fillStyle="#fff";x.fillRect(0,0,W,H);x.textBaseline="alphabetic";x.fillStyle="#4c6760";x.font="500 22px Archivo,sans-serif";x.fillText("30 Leis da Sabedoria · Thiago Bittencourt",M,H-60);out.push(c);y=140};
+ const quebra=(t,f,w)=>{x.font=f;const ls=[];t.split("\n").forEach(q=>{let a="";q.split(/\s+/).forEach(pl=>{while(x.measureText(pl).width>w){let i=pl.length;while(i>1&&x.measureText(pl.slice(0,i)).width>w)i--;if(a){ls.push(a);a=""}ls.push(pl.slice(0,i));pl=pl.slice(i)}const b=a?a+" "+pl:pl;if(x.measureText(b).width>w){ls.push(a);a=pl}else a=b});ls.push(a)});return ls};
+ const txt=(t,f,cor,lh,rec=0)=>{quebra(t,f,T-rec).forEach(q=>{if(y+lh>H-120)pag();y+=lh;x.font=f;x.fillStyle=cor;x.fillText(q,M+rec,y)})};
+ const S="Newsreader,Georgia,serif",U="Archivo,sans-serif";
+ pag();x.fillStyle="#12372F";x.fillRect(0,0,W,350);
+ x.fillStyle="#E9A37C";x.font=`600 28px ${U}`;x.fillText(`Lei ${l.n} de 30`,M,110);
+ x.fillStyle="#fff";let tf=78;do{x.font=`500 ${tf}px ${S}`;tf-=4}while(x.measureText(l.t).width>T);x.fillText(l.t,M,205);
+ x.font=`500 27px ${U}`;const nome=(E.nome||"").trim();x.fillText((nome?nome+" · ":"")+new Date().toLocaleDateString("pt-BR",{day:"numeric",month:"long",year:"numeric"}),M,280);y=385;
+ txt(l.v,`italic 400 34px ${S}`,"#12372F",46);y+=4;txt(l.ref+", em palavras simples",`600 21px ${U}`,"#B4532A",32);y+=34;
+ const lf=`500 42px ${S}`,ls=quebra(l.lei,lf,T-80),bh=ls.length*54+58;x.fillStyle="#F1E6DC";x.fillRect(M,y,T,bh);x.fillStyle="#12372F";x.font=lf;ls.forEach((q,i)=>x.fillText(q,M+40,y+70+i*54));y+=bh+26;
+ r.forEach(([a,b])=>{if(y>H-260)pag();y+=14;txt(a,`600 25px ${U}`,"#B4532A",34);y+=4;txt(b,`400 35px ${S}`,"#1b2b27",47);y+=14});
+ if(E["l"+n+"_d"]==null){if(y>H-330)pag();y+=14;txt("No domingo: o que mudou em mim?",`600 25px ${U}`,"#B4532A",34);x.strokeStyle="#a9b8b2";x.lineWidth=2;for(let i=0;i<2;i++){y+=62;x.beginPath();x.moveTo(M,y);x.lineTo(W-M,y);x.stroke()}y+=14}
+ if(y>H-260)pag();y+=20;txt("Oração",`600 25px ${U}`,"#B4532A",34);txt(l.ora,`italic 400 31px ${S}`,"#2c4841",42);
+ return out}
+function pdf(cs){const enc=new TextEncoder(),pt=[];let tam=0;const off=[],w=d=>{const u=typeof d==="string"?enc.encode(d):d;pt.push(u);tam+=u.length},ob=(n,f)=>{off[n]=tam;w(n+" 0 obj\n");f();w("\nendobj\n")};
+ w("%PDF-1.4\n");ob(1,()=>w("<</Type/Catalog/Pages 2 0 R>>"));ob(2,()=>w(`<</Type/Pages/Count ${cs.length}/Kids[${cs.map((_,i)=>`${3+i*3} 0 R`).join(" ")}]>>`));
+ cs.forEach((c,i)=>{const a=3+i*3,j=Uint8Array.from(atob(c.toDataURL("image/jpeg",.9).split(",")[1]),z=>z.charCodeAt(0)),k="q 595 0 0 842 0 0 cm /I Do Q";
+  ob(a,()=>w(`<</Type/Page/Parent 2 0 R/MediaBox[0 0 595 842]/Resources<</XObject<</I ${a+1} 0 R>>>>/Contents ${a+2} 0 R>>`));
+  ob(a+1,()=>{w(`<</Type/XObject/Subtype/Image/Width ${c.width}/Height ${c.height}/ColorSpace/DeviceRGB/BitsPerComponent 8/Filter/DCTDecode/Length ${j.length}>>stream\n`);w(j);w("\nendstream")});
+  ob(a+2,()=>w(`<</Length ${k.length}>>stream\n${k}\nendstream`))});
+ const x=tam,n=off.length;w(`xref\n0 ${n}\n0000000000 65535 f \n`+off.slice(1).map(o=>String(o).padStart(10,"0")+" 00000 n \n").join("")+`trailer<</Size ${n}/Root 1 0 R>>\nstartxref\n${x}\n%%EOF`);
+ return new Blob(pt,{type:"application/pdf"})}
+async function manda(n,baixa,msg){const b=pdf(folha(n)),nome=`minha-folha-lei-${n}.pdf`,f=new File([b],nome,{type:"application/pdf"});
+ if(!baixa&&navigator.canShare&&navigator.canShare({files:[f]})){try{await navigator.share({files:[f],title:`Lei ${n}: minha folha`});msg.textContent="Pronto. Guarde num lugar que você abre todo dia.";return}catch(e){if(e.name==="AbortError"){msg.textContent="Você fechou antes de mandar. A folha continua aqui.";return}}}
+ const u=URL.createObjectURL(b),a=document.createElement("a");a.href=u;a.download=nome;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),60000);msg.textContent="A folha foi baixada neste aparelho. Agora você pode mandá-la para o seu WhatsApp ou e-mail."}
+/* ---------- controles ---------- */
+$("#ant").onclick=()=>vai(-1);$("#seg").onclick=()=>vai(1);
+const campo=e=>e.closest&&e.closest("input,textarea,button,label,a,dialog");
+addEventListener("keydown",e=>{if(campo(e.target)&&!e.target.matches("footer button")||$("dialog[open]"))return;if(e.key==="ArrowRight"||e.key==="PageDown")vai(1);if(e.key==="ArrowLeft"||e.key==="PageUp")vai(-1)});
+let t0=null,arr=0;m.addEventListener("touchstart",e=>{t0=e.touches.length===1&&!e.target.closest("input,textarea")?[e.touches[0].clientX,e.touches[0].clientY]:null},{passive:true});
+m.addEventListener("touchend",e=>{if(!t0)return;const dx=e.changedTouches[0].clientX-t0[0],dy=e.changedTouches[0].clientY-t0[1];t0=null;if(Math.abs(dx)>50&&Math.abs(dx)>1.5*Math.abs(dy)){arr=Date.now();vai(dx<0?1:-1)}},{passive:true});
+m.addEventListener("click",e=>{if(campo(e.target)||Date.now()-arr<400||String(getSelection()))return;const r=m.getBoundingClientRect(),x=(e.clientX-r.left)/r.width;if(x>.72)vai(1);else if(x<.28)vai(-1)});
+document.querySelectorAll("[data-f]").forEach(b=>b.onclick=()=>b.closest("dialog").close());
+$("#bi").onclick=()=>{let u="";$("#lista").innerHTML=P.map((g,n)=>{if(g.cap===u)return"";u=g.cap;return`<button class="ir" data-n="${n}" aria-current="${g.cap===P[at].cap}">${esc(g.cap)}</button>`}).join("");$("#lista").querySelectorAll("button").forEach(b=>b.onclick=()=>{$("#di").close();mostra(+b.dataset.n,1)});$("#di").showModal()};
+$("#ba").onclick=()=>$("#da").showModal();
+function visual(){document.documentElement.dataset.tema=E.tema||"claro";document.documentElement.style.setProperty("--fs",(E.fs||20)+"px");$("#tl").querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",+b.dataset.v===+(E.fs||20)));$("#tc").querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===(E.tema||"claro")))}
+$("#tl").onclick=e=>{const b=e.target.closest("button");if(b){E.fs=+b.dataset.v;salva();visual();refaz()}};
+$("#tc").onclick=e=>{const b=e.target.closest("button");if(b){E.tema=b.dataset.v;salva();visual()}};
+let larg=innerWidth,tz;addEventListener("resize",()=>{clearTimeout(tz);tz=setTimeout(()=>{const f=document.activeElement;if(innerWidth===larg&&f&&f.matches("input,textarea"))return;larg=innerWidth;refaz()},200)});
+visual();refaz();
+Promise.all(["400 20px Newsreader","500 20px Newsreader","italic 400 20px Newsreader","500 20px Archivo","600 20px Archivo"].map(f=>document.fonts.load(f))).then(refaz,()=>{});
+</script>
+</body>
+</html>
